@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineVerse – Movie Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <!-- SITE HEADER -->
+    <div class="site-header">
+      <div class="site-header__logo">
+        <span class="logo-icon">▶</span>
+        <span class="logo-text">CineVerse</span>
+      </div>
+      <div class="site-header__tagline">Powered by TMDB</div>
+    </div>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+      <div class="hero__particles" id="particles"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">🎬 Discover Movies by Genre</p>
+        <h1 class="hero__title">
+          Apni Pasandida<br /><span class="hero__title--accent">Category</span>
+          Chuniye
+        </h1>
+        <p class="hero__subtitle">
+          Neeche kisi bhi <strong>Category</strong> par click karein —<br />
+          uss genre ki sabse popular movies turant dikhne lagengi!
+        </p>
+        <div class="hero__arrow">
+          <span>↓</span>
+        </div>
+      </div>
+      <div class="hero__glow hero__glow--left"></div>
+      <div class="hero__glow hero__glow--right"></div>
+    </section>
+
+    <!-- ACTIVE CATEGORY LABEL -->
+    <div class="active-genre-bar" id="activeGenreBar">
+      <span class="active-genre-bar__label">Abhi dikh rahi hain:</span>
+      <span class="active-genre-bar__name" id="activeGenreName">—</span>
+      <span class="active-genre-bar__movies">Movies</span>
+    </div>
+
+    <!-- GENRE BUTTONS -->
+    <header id="genresListContainer"></header>
+
+    <!-- MOVIES GRID -->
+    <main id="genresMoviesList">
+      <div class="loading-state" id="loadingState">
+        <div class="spinner"></div>
+        <p>Movies load ho rahi hain…</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Made with ❤️ using
+        <a href="https://www.themoviedb.org" target="_blank">TMDB API</a>
+      </p>
+    </footer>
+  </body>
+</html>
